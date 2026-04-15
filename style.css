@@ -1,0 +1,25 @@
+#div1{
+    height: 150px;
+    width: 400px;
+    background-color: rgb(90, 166, 196);
+    text-align: center;
+   margin-top: 150px;
+   margin-left: 320px;
+   border-radius: 20px;
+  
+  
+}
+#color{
+    /* text-align: center; */
+    color: black;
+  padding-top: 5px;
+
+}
+#button{
+ justify-content: center;
+ margin-top: 50px;
+ font-size:30px;
+ border-bottom-left-radius: 20px;
+ border-top-right-radius: 20px;
+
+}
