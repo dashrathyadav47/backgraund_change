@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- <div id="first-div">
+        <h2 id="color">Color</h2>
+        <button id="button">Click me</button>
+    </div> -->
+    <!-- <script>
+        document.getElementById("button").addEventListener("click",()=>{
+            const randomNumber=Math.floor(Math.random()*16777215);
+            const randomCode="#"+randomNumber.toString(16);
+            document.body.stylebackgroundColor=randomcode;
+            document.getElementById("color").innerHTML=randomCode;
+        });
+    </script> -->
+<div id="div1">
+        <h2 id="color">Color</h2>
+        <button id="button">Click me</button>
+    </div>
+
+<script>
+    document.getElementById('button').addEventListener('click',()=>{  //'click',()=>{} efi function
+const number= Math.floor( Math.random()*16777215) //color no genret
+//no convert color code
+ const color="#" + number.toString(16) ;
+//console.log (color);
+
+
+document.body.style.background=color;
+//h2 me color ka hecsda no print hota h
+document.getElementById("color").innerHTML=color;
+
+console.log(color);
+    })
+
+
+</script>
+</body>
+</html>
+
+
+
+
+
